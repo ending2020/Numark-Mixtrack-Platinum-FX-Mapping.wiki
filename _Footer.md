@@ -1,0 +1,1 @@
+https://mixxx.discourse.group/t/numark-mixtrack-platinum-fx-mapping/19985/11
